@@ -1,5 +1,5 @@
 
-# Ex 1:Datatypes-Boolean Expression Evaluation in Python
+# QUESTION-2.PY
 ## NAME: AAKAH.S
 ## REGISTER NUMBER: 26013846
 ## 🎯 Aim
